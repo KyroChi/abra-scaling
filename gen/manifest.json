@@ -1,0 +1,92 @@
+{
+"sizes": [
+"60m",
+"120m",
+"250m",
+"500m",
+"1b",
+"2b"
+],
+"sizeLabels": {
+"60m": "60M",
+"120m": "120M",
+"250m": "250M",
+"500m": "500M",
+"1b": "1B",
+"2b": "2B"
+},
+"cfg": {
+"prompts": [
+{
+"key": "sneakers",
+"label": "a pair of sneakers"
+},
+{
+"key": "shiba",
+"label": "a shiba inu"
+},
+{
+"key": "stopsign",
+"label": "a stop sign knocked over on a sidewalk"
+},
+{
+"key": "plane",
+"label": "a prop plane flying low over the Great Wall"
+},
+{
+"key": "opera",
+"label": "a high-contrast photo of the Sydney Opera House at night"
+},
+{
+"key": "dragon",
+"label": "a black dragon perched on a tall Egyptian obelisk"
+}
+],
+"cfgs": [
+2,
+3,
+4,
+5
+]
+},
+"quality": {
+"prompts": [
+{
+"key": "sneakers",
+"label": "a pair of sneakers"
+},
+{
+"key": "shiba",
+"label": "a shiba inu"
+},
+{
+"key": "daikon",
+"label": "a baby daikon radish in a tutu walking a dog"
+},
+{
+"key": "giraffe",
+"label": "a giraffe"
+},
+{
+"key": "runner",
+"label": "a woman running"
+},
+{
+"key": "platter",
+"label": "a colorful food platter"
+},
+{
+"key": "train",
+"label": "the interior of a train"
+},
+{
+"key": "corgi",
+"label": "a corgi wearing a party hat"
+},
+{
+"key": "latte",
+"label": "latte art"
+}
+]
+}
+}
